@@ -70,7 +70,7 @@
     "compare-versions": "^3.4.0",
     "commonmark": "^0.27.0",
     "cpy-cli": "~2.0.0",
-    "jsonpath": "1.0.0",
+    "jsonpath": "1.2.1",
     "linq-es2015": "^2.4.25",
     "mkdirp": "~0.5.1",
     "rimraf": "~3.0.0",
